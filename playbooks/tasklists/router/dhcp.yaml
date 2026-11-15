@@ -13,7 +13,7 @@
     checksum: "sha256:16c1e9cf97cacbc9258332aac39fe1ad3aee83019a13b24d7f7b079deccf90cd"
 - name: ISC Kea Repo
   ansible.builtin.get_url:
-    url: "https://dl.cloudsmith.io/public/isc/kea-3-0/config.deb.txt?distro={{ ansible_distribution }}&codename={{ ansible_distribution_release }}&component=main"
+    url: "https://dl.cloudsmith.io/public/isc/kea-3-0/config.deb.txt?distro={{ ansible_facts['distribution'] }}&codename={{ ansible_facts['distribution_release'] }}&component=main"
     dest: /etc/apt/sources.list.d/isc-kea-3-0.list
     mode: "0644"
   register: isc_kea_repo

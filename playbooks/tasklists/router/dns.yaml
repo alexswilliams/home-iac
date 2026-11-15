@@ -15,7 +15,7 @@
     dest: /etc/apt/sources.list.d/isc-bind-9.list
     mode: "0644"
     content: |
-      deb [signed-by=/usr/share/keyrings/debsuryorg-archive-keyring.gpg] https://packages.sury.org/bind/ {{ ansible_distribution_release }} main
+      deb [signed-by=/usr/share/keyrings/debsuryorg-archive-keyring.gpg] https://packages.sury.org/bind/ {{ ansible_facts['distribution_release'] }} main
   register: isc_bind_repo
 - name: Refresh apt
   ansible.builtin.apt:

@@ -31,6 +31,7 @@
     - { "dir": "/var/lib/registry", mode: "0770" }
 - name: Registry Tarball
   ansible.builtin.get_url:
+    # https://github.com/distribution/distribution/releases/
     url: "https://github.com/distribution/distribution/releases/download/v3.1.2/registry_3.1.2_linux_arm64.tar.gz"
     decompress: true
     dest: "/opt/registry/"

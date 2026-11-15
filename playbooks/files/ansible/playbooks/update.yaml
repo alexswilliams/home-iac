@@ -7,7 +7,7 @@
         name: "*"
         state: latest
         update_cache: true
-        update_only: true
+        releasever: "latest"
       when: ansible_facts['os_family'] == 'RedHat'
     - name: Autoremove packages (DNF)
       ansible.builtin.dnf:

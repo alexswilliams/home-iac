@@ -36,11 +36,12 @@
 
 - name: "Prometheus Node Exporter"
   hosts: "localmachines"
-  # Remember that to use this you first need to `ansible-galaxy collection install prometheus.prometheus`
+  # Remember that to use this you first need to `ansible-galaxy collection install --upgrade prometheus.prometheus`
   roles:
     - prometheus.prometheus.node_exporter
   vars:
-    node_exporter_version: "1.11.1"
+    # https://github.com/prometheus/node_exporter/releases
+    node_exporter_version: "1.12.1"
     node_exporter_config_dir: "/etc/node_exporter"
     node_exporter_system_user: "node-exp"
     node_exporter_system_group: "node-exp"
