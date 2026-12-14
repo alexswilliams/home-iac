@@ -1,0 +1,15 @@
+$TTL 10m
+@ IN SOA router-pi.work.homenet. hostmaster.homenet. (
+  2026121401  ; serial
+  1m          ; secondary server refresh interval
+  1m          ; secondary sever retry interval
+  365d        ; secondary server expire-on-split-brain duration
+  10          ; nxdomain cache time
+)
+
+      IN  NS    router-pi.work.homenet.
+
+2     IN  PTR   router-pi.work.homenet.
+10    IN  PTR   m1-wifi.work.homenet.
+11    IN  PTR   dock-wired.work.homenet.
+12    IN  PTR   thunderbolt-nic.work.homenet.

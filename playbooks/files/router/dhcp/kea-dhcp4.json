@@ -42,13 +42,13 @@
             "space": "dhcp4",
             "name": "domain-name",
             "code": 15,
-            "data": "management.local"
+            "data": "management.homenet"
           },
           {
             "space": "dhcp4",
             "name": "domain-search",
             "code": 119,
-            "data": "management.local"
+            "data": "management.homenet"
           },
           {
             "space": "dhcp4",
@@ -106,13 +106,13 @@
             "space": "dhcp4",
             "name": "domain-name",
             "code": 15,
-            "data": "main.local"
+            "data": "main.homenet"
           },
           {
             "space": "dhcp4",
             "name": "domain-search",
             "code": 119,
-            "data": "main.local, management.local, work.local, media.local, iot.local, monitoring.local, guest.local, local"
+            "data": "main.homenet, management.homenet, work.homenet, media.homenet, iot.homenet, monitoring.homenet, guest.homenet, local"
           },
           {
             "space": "dhcp4",
@@ -180,13 +180,13 @@
             "space": "dhcp4",
             "name": "domain-name",
             "code": 15,
-            "data": "work.local"
+            "data": "work.homenet"
           },
           {
             "space": "dhcp4",
             "name": "domain-search",
             "code": 119,
-            "data": "work.local, monitoring.local"
+            "data": "work.homenet, monitoring.homenet"
           },
           {
             "space": "dhcp4",
@@ -239,13 +239,13 @@
             "space": "dhcp4",
             "name": "domain-name",
             "code": 15,
-            "data": "media.local"
+            "data": "media.homenet"
           },
           {
             "space": "dhcp4",
             "name": "domain-search",
             "code": 119,
-            "data": "media.local"
+            "data": "media.homenet"
           },
           {
             "space": "dhcp4",
@@ -319,13 +319,13 @@
             "space": "dhcp4",
             "name": "domain-name",
             "code": 15,
-            "data": "iot.local"
+            "data": "iot.homenet"
           },
           {
             "space": "dhcp4",
             "name": "domain-search",
             "code": 119,
-            "data": "iot.local"
+            "data": "iot.homenet"
           },
           {
             "space": "dhcp4",
@@ -573,13 +573,13 @@
             "space": "dhcp4",
             "name": "domain-name",
             "code": 15,
-            "data": "monitoring.local"
+            "data": "monitoring.homenet"
           },
           {
             "space": "dhcp4",
             "name": "domain-search",
             "code": 119,
-            "data": "monitoring.local"
+            "data": "monitoring.homenet"
           },
           {
             "space": "dhcp4",
@@ -632,13 +632,13 @@
             "space": "dhcp4",
             "name": "domain-name",
             "code": 15,
-            "data": "guest.local"
+            "data": "guest.homenet"
           },
           {
             "space": "dhcp4",
             "name": "domain-search",
             "code": 119,
-            "data": "guest.local"
+            "data": "guest.homenet"
           },
           {
             "space": "dhcp4",

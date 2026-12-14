@@ -1,0 +1,18 @@
+$TTL 10m
+@ IN SOA router-pi.management.homenet. hostmaster.homenet. (
+  2026121401  ; serial
+  1m          ; secondary server refresh interval
+  1m          ; secondary sever retry interval
+  365d        ; secondary server expire-on-split-brain duration
+  10          ; nxdomain cache time
+)
+
+      IN  NS    router-pi.management.homenet.
+
+2     IN  PTR   router-pi.management.homenet.
+10    IN  PTR   top-switch.management.homenet.
+11    IN  PTR   work-desk-switch.management.homenet.
+12    IN  PTR   media-switch.management.homenet.
+20    IN  PTR   work-ap-902.management.homenet.
+239   IN  PTR   netgear-default-addr.management.homenet.
+254   IN  PTR   dummy-gateway.management.homenet.

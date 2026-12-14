@@ -1,0 +1,65 @@
+$TTL 10m
+@ IN SOA router-pi.iot.homenet. hostmaster.homenet. (
+  2026121401  ; serial
+  1m          ; secondary server refresh interval
+  1m          ; secondary sever retry interval
+  365d        ; secondary server expire-on-split-brain duration
+  10          ; nxdomain cache time
+)
+
+      IN  NS    router-pi.iot.homenet.
+
+2     IN  PTR   router-pi.iot.homenet.
+
+5     IN  PTR   access-point-700v2.iot.homenet.
+
+10    IN  PTR   monitoring-pi-4b.iot.homenet.
+
+30    IN  PTR   garmin-vivoactive.iot.homenet.
+
+40    IN  PTR   kl130b-living-room.iot.homenet.
+41    IN  PTR   kl130b-landing.iot.homenet.
+42    IN  PTR   kl130b-snug.iot.homenet.
+43    IN  PTR   kl130b-box-room.iot.homenet.
+44    IN  PTR   kl110b-hall.iot.homenet.
+45    IN  PTR   kl50b-front-bedroom.iot.homenet.
+46    IN  PTR   l535b-back-bedroom.iot.homenet.
+47    IN  PTR   l535b-office.iot.homenet.
+48    IN  PTR   hs100-christmas-lights.iot.homenet.
+49    IN  PTR   hs100-living-room-lamp.iot.homenet.
+50    IN  PTR   hs100-lava-lamp.iot.homenet.
+51    IN  PTR   l900-bookshelf-strip.iot.homenet.
+52    IN  PTR   p110-bookshelf-ball-lights.iot.homenet.
+
+70    IN  PTR   hs110-work-desk-power.iot.homenet.
+71    IN  PTR   hs110-pc-desk-power.iot.homenet.
+72    IN  PTR   hs110-air-purifier.iot.homenet.
+73    IN  PTR   p100-radiator-power.iot.homenet.
+74    IN  PTR   hs110-kettle.iot.homenet.
+75    IN  PTR   p100-slow-cooker.iot.homenet.
+76    IN  PTR   kp115-microwave-power.iot.homenet.
+77    IN  PTR   p110-toaster.iot.homenet.
+78    IN  PTR   kp115-av-power.iot.homenet.
+
+90    IN  PTR   radiator-wifi.iot.homenet.
+91    IN  PTR   hive-hub.iot.homenet.
+92    IN  PTR   trmnl.iot.homenet.
+93    IN  PTR   withings-scales.iot.homenet.
+94    IN  PTR   bindicator.iot.homenet.
+
+110   IN  PTR   google-home-front-bedroom.iot.homenet.
+111   IN  PTR   google-home-kitchen.iot.homenet.
+112   IN  PTR   google-home-living-room.iot.homenet.
+113   IN  PTR   google-home-office.iot.homenet.
+114   IN  PTR   google-hub-bedroom.iot.homenet.
+
+130   IN  PTR   c110-front-camera.iot.homenet.
+131   IN  PTR   c110-chimney-camera.iot.homenet.
+
+190   IN  PTR   sonoff-tbr.iot.homenet.
+
+200   IN  PTR   pixel-4.iot.homenet.
+201   IN  PTR   pixel-6.iot.homenet.
+202   IN  PTR   pixel-8.iot.homenet.
+
+210   IN  PTR   tablet.iot.homenet.

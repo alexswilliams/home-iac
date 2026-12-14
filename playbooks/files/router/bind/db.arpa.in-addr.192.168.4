@@ -1,0 +1,19 @@
+$TTL 10m
+@ IN SOA router-pi.media.homenet. hostmaster.homenet. (
+  2026121401  ; serial
+  1m          ; secondary server refresh interval
+  1m          ; secondary sever retry interval
+  365d        ; secondary server expire-on-split-brain duration
+  10          ; nxdomain cache time
+)
+
+      IN  NS    router-pi.media.homenet.
+
+2     IN  PTR   router-pi.media.homenet.
+10    IN  PTR   amazon-tv-wired.media.homenet.
+11    IN  PTR   amazon-tv-wifi.media.homenet.
+12    IN  PTR   chromecast-wired.media.homenet.
+13    IN  PTR   chromecast-wifi.media.homenet.
+200   IN  PTR   pixel-4.media.homenet.
+201   IN  PTR   pixel-6.media.homenet.
+202   IN  PTR   pixel-8.media.homenet.

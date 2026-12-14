@@ -1,12 +1,12 @@
 $TTL 10m
-@ IN SOA router-pi.guest.local. hostmaster.local. (
-  2026011801  ; serial
+@ IN SOA router-pi.guest.homenet. hostmaster.homenet. (
+  2026121401  ; serial
   1m          ; secondary server refresh interval
   1m          ; secondary sever retry interval
-  365d        ; secondary server expire-on-split-brain duratoin
+  365d        ; secondary server expire-on-split-brain duration
   10          ; nxdomain cache time
 )
 
-  IN NS router-pi.guest.local.
+  IN NS router-pi.guest.homenet.
 
 router-pi             IN  A     192.168.100.2

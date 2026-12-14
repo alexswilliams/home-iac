@@ -1,21 +1,21 @@
 $TTL 10m
-@ IN SOA router-pi.iot.local. hostmaster.local. (
-  2026011801  ; serial
+@ IN SOA router-pi.iot.home. hostmaster.home. (
+  2026110901  ; serial
   1m          ; secondary server refresh interval
   1m          ; secondary sever retry interval
-  365d        ; secondary server expire-on-split-brain duratoin
+  365d        ; secondary server expire-on-split-brain duration
   10          ; nxdomain cache time
 )
 
-  IN NS router-pi.iot.local.
+  IN NS router-pi.iot.home.
 
 router-pi             IN  A     192.168.5.2
 
 access-point-700v2    IN  A     192.168.5.5
 
 monitoring-pi-4b      IN  A     192.168.5.10
-pompi                 IN  CNAME monitoring-pi-4b.iot.local.
-homeassistant         IN  CNAME monitoring-pi-4b.iot.local.
+pompi                 IN  CNAME monitoring-pi-4b.iot.home.
+homeassistant         IN  CNAME monitoring-pi-4b.iot.home.
 
 
 garmin-vivoactive     IN  A     192.168.5.30

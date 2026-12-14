@@ -1,0 +1,13 @@
+$TTL 10m
+@ IN SOA router-pi.external.homenet. hostmaster.homenet. (
+  2026121401  ; serial
+  1m          ; secondary server refresh interval
+  1m          ; secondary sever retry interval
+  365d        ; secondary server expire-on-split-brain duration
+  10          ; nxdomain cache time
+)
+
+      IN  NS    router-pi.external.homenet.
+
+1     IN  PTR   modem.external.homenet.
+2     IN  PTR   router-pi.external.homenet.
