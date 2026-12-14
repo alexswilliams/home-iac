@@ -32,11 +32,11 @@
 - name: Registry Tarball
   ansible.builtin.get_url:
     # https://github.com/distribution/distribution/releases/
-    url: "https://github.com/distribution/distribution/releases/download/v3.1.2/registry_3.1.2_linux_arm64.tar.gz"
+    url: "https://github.com/distribution/distribution/releases/download/v3.1.4/registry_3.1.4_linux_arm64.tar.gz"
     decompress: true
     dest: "/opt/registry/"
     mode: "0755"
-    checksum: "sha256:09d26f88d2c0f161bd1b8bfc6c123571cc3d291dcca8af5477b3cacc4ec95e73"
+    checksum: "sha256:5354f954868bf14072f9720d284fa52329ac281339ef427ba844d416935f1bc6"
   register: download_registry_tarball
 - name: Clean Registry Binary on new download
   ansible.builtin.file:
@@ -47,7 +47,7 @@
   ansible.builtin.unarchive:
     creates: "/opt/registry/registry"
     remote_src: true
-    src: "/opt/registry/registry_3.1.2_linux_arm64.tar.gz"
+    src: "/opt/registry/registry_3.1.4_linux_arm64.tar.gz"
     dest: "/opt/registry/"
     include: [ "registry" ]
     owner: root
