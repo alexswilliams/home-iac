@@ -32,11 +32,11 @@
 - name: Registry Tarball
   ansible.builtin.get_url:
     # https://github.com/distribution/distribution/releases/
-    url: "https://github.com/distribution/distribution/releases/download/v3.1.4/registry_3.1.4_linux_arm64.tar.gz"
+    url: "https://github.com/distribution/distribution/releases/download/v3.1.5/registry_3.1.5_linux_arm64.tar.gz"
     decompress: true
     dest: "/opt/registry/"
     mode: "0755"
-    checksum: "sha256:5354f954868bf14072f9720d284fa52329ac281339ef427ba844d416935f1bc6"
+    checksum: "sha256:05ca795bba490ffa4bd263282f208561432d4476c66282ce33f0e74792f4c8d2"
   register: download_registry_tarball
 - name: Clean Registry Binary on new download
   ansible.builtin.file:

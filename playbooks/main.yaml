@@ -41,7 +41,7 @@
     - prometheus.prometheus.node_exporter
   vars:
     # https://github.com/prometheus/node_exporter/releases
-    node_exporter_version: "1.12.1"
+    node_exporter_version: "1.13.1"
     node_exporter_config_dir: "/etc/node_exporter"
     node_exporter_system_user: "node-exp"
     node_exporter_system_group: "node-exp"

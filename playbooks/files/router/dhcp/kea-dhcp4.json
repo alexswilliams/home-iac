@@ -155,6 +155,11 @@
             "ip-address": "192.168.2.12"
           },
           {
+            "hostname": "netbook-wifi",
+            "hw-address": "74:2f:68:05:7a:8d",
+            "ip-address": "192.168.2.15"
+          },
+          {
             "hostname": "pixel-4",
             "hw-address": "f8:0f:f9:d2:d3:74",
             "ip-address": "192.168.2.200"
