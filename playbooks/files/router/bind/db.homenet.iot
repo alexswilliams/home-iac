@@ -1,6 +1,6 @@
 $TTL 10m
 @ IN SOA router-pi.iot.home. hostmaster.home. (
-  2026110901  ; serial
+  2026122701  ; serial
   1m          ; secondary server refresh interval
   1m          ; secondary sever retry interval
   365d        ; secondary server expire-on-split-brain duration
@@ -66,3 +66,4 @@ pixel-6               IN  A     192.168.5.201
 pixel-8               IN  A     192.168.5.202
 
 tablet                IN  A     192.168.5.210
+netbook-wifi          IN  A     192.168.5.211

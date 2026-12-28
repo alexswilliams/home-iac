@@ -566,6 +566,11 @@
             "hostname": "tablet",
             "hw-address": "b8:08:d7:e2:06:fa",
             "ip-address": "192.168.5.210"
+          },
+          {
+            "hostname": "netbook-wifi",
+            "hw-address": "74:2f:68:05:7a:8d",
+            "ip-address": "192.168.5.211"
           }
         ]
       },
